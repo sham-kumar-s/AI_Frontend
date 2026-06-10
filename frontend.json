@@ -1,0 +1,194 @@
+{
+  "name": "AI_Frontend",
+  "path": "/Users/shamkumar/Desktop/AI/AI_Frontend",
+  "type": "directory",
+  "children": [
+    {
+      "name": "public",
+      "type": "folder",
+      "children": [
+        {
+          "name": "favicon.svg",
+          "type": "file"
+        },
+        {
+          "name": "icons.svg",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "src",
+      "type": "folder",
+      "children": [
+        {
+          "name": "assets",
+          "type": "folder",
+          "children": [
+            {
+              "name": "hero.png",
+              "type": "file"
+            },
+            {
+              "name": "react.svg",
+              "type": "file"
+            },
+            {
+              "name": "vite.svg",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "components",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ChatInput.tsx",
+              "type": "file"
+            },
+            {
+              "name": "ChatWindow.tsx",
+              "type": "file"
+            },
+            {
+              "name": "ConversationList.tsx",
+              "type": "file"
+            },
+            {
+              "name": "MemoriesSidebar.tsx",
+              "type": "file"
+            },
+            {
+              "name": "Message.tsx",
+              "type": "file"
+            },
+            {
+              "name": "UserSettings.tsx",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "context",
+          "type": "folder",
+          "children": [
+            {
+              "name": "ChatContext.tsx",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "hooks",
+          "type": "folder",
+          "children": [
+            {
+              "name": "useLocalStorage.ts",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "pages",
+          "type": "folder"
+        },
+        {
+          "name": "services",
+          "type": "folder",
+          "children": [
+            {
+              "name": "api.ts",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "types",
+          "type": "folder",
+          "children": [
+            {
+              "name": "index.ts",
+              "type": "file"
+            }
+          ]
+        },
+        {
+          "name": "utils",
+          "type": "folder"
+        },
+        {
+          "name": "App.css",
+          "type": "file"
+        },
+        {
+          "name": "App.tsx",
+          "type": "file"
+        },
+        {
+          "name": "index.css",
+          "type": "file"
+        },
+        {
+          "name": "main.tsx",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": ".gitignore",
+      "type": "file"
+    },
+    {
+      "name": "README.md",
+      "type": "file"
+    },
+    {
+      "name": "eslint.config.js",
+      "type": "file"
+    },
+    {
+      "name": "index.html",
+      "type": "file"
+    },
+    {
+      "name": "package-lock.json",
+      "type": "file"
+    },
+    {
+      "name": "package.json",
+      "type": "file"
+    },
+    {
+      "name": "postcss.config.js",
+      "type": "file"
+    },
+    {
+      "name": "tailwind.config.js",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.app.json",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.json",
+      "type": "file"
+    },
+    {
+      "name": "tsconfig.node.json",
+      "type": "file"
+    },
+    {
+      "name": "vite.config.ts",
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "generated": "2026-06-08T10:42:11.272Z",
+    "generator": "FileTree Pro Extension",
+    "version": "0.2.0",
+    "showIcons": false,
+    "maxDepth": 10
+  }
+}
